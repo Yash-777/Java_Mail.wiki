@@ -1,4 +1,6 @@
-Generate using follwoing commands:
+> Server certificates may be ["self-signed"](https://www.oracle.com/technetwork/java/sslnotes-150073.txt)
+
+[KeyStore Explorer](http://keystore-explorer.org/): Generate [Self-Sign the Certificate](https://docs.oracle.com/cd/E19476-01/821-0506/using-the-jks-key-manager-provider.html) using following commands: with [X.500 Distinguished Names](https://docs.oracle.com/javase/1.5.0/docs/tooldocs/solaris/keytool.html#DName)
 
 ```
 D:/Yash>keytool -genkey -alias MyServer -keyalg RSA -validity 1825 -keystore "D:/Yash/MyServe
