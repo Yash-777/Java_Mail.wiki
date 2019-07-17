@@ -53,3 +53,14 @@ alias.pkv [...]signed message for Key Type:[Exchange, Signed]
 
 > [The cacerts Certificates File](https://docs.oracle.com/javase/6/docs/technotes/tools/windows/keytool.html#KeyStore%20Implementation)
 
+---
+
+### [Configuring Security Between Clients and Servers](https://docs.oracle.com/cd/E19476-01/821-0506/configuring-security.html)
+
+> Public Key Cryptography Standards (PKCS)
+<sup>[wiki](https://en.wikipedia.org/wiki/PKCS)</sup>: These are a group of public-key cryptography standards devised and published by RSA Security LLC, starting in the early 1990s. The company published the standards to promote the use of the cryptography techniques to which they had patents, such as the RSA algorithm, the Schnorr signature algorithm and several others.
+
+
+> RSA (Rivest–Shamir–Adleman)<sup>[wiki](https://en.wikipedia.org/wiki/RSA_(cryptosystem))</sup> is one of the first public-key cryptosystems and is widely used for secure data transmission. In such a cryptosystem, the encryption key is public and it is different from the decryption key which is kept secret (private).
+
+> Java Cryptography Extension (JCE) [Unlimited Strength Jurisdiction Policy Files 8 Download](https://www.oracle.com/technetwork/java/javase/downloads/jce8-download-2133166.html)
