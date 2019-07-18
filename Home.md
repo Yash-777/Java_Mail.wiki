@@ -28,7 +28,7 @@ partners outside a company.  The second approach is probably most
 common for servers used within a company.
 
 1. Server certificates may be signed be a well known public
-   **Certificate Authority**.  The default Java keystore file contains
+   **Certificate Authority** (TrustedRoot CA [`.pfx`](https://pki.atos.net/trustcenter/en/pki-services/ssl-certificates), `.p12`).  The default Java keystore file contains
    the public keys of well known Certificate Authorities and can
    verify the server's certificate by following the chain of
    certificates signing the server's certificate back to one of
@@ -37,7 +37,7 @@ common for servers used within a company.
    In this case the client doesn't need to manage certificates
    explicitly but can just use the default keystore file.
 
-2. Server certificates may be "**self-signed**".  In this case there is
+2. Server certificates may be "**self-signed**" (`.jks`).  In this case there is
    no chain of signatures to use in verifying the server's certificate.
    Instead, the client will need the server's certificate in the
    client's keystore file.  The server's certificate is imported into
