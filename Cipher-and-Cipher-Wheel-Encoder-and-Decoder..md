@@ -71,9 +71,8 @@ secretMsg private_bytes(openMsg, private_key, encryption_algorithm) // CMSAlgori
 openMsg public_bytes(secretMsg, public_key)
 ```
 
-| Digital signatures, but not encrypted | Message Signature And Verification for Prof of Identity | Asymmetric key encryption |  Diffie–Hellman key exchange |
-| :--: | :--: | :--: | :--: |
-| Email Signing with Multipart (Cer + Publickey) | Verify the Identity | [RSA is a public-key algorithm](https://cryptography.io/en/latest/hazmat/primitives/asymmetric/rsa/) for encrypting and signing messages. | [Diffie-Hellman](https://cryptography.io/en/latest/hazmat/primitives/asymmetric/dh/) key exchange (D–H) is a method that allows two parties to jointly agree on a, shared secret using an insecure channel. |
-| <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/78/Private_key_signing.svg/250px-Private_key_signing.svg.png" width="370px" height="200px"> | <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/3/34/Public-Key-Infrastructure.svg/300px-Public-Key-Infrastructure.svg.png" width="570px" height="240px"> | ![](https://upload.wikimedia.org/wikipedia/commons/thumb/f/f9/Public_key_encryption.svg/250px-Public_key_encryption.svg.png) | ![](https://upload.wikimedia.org/wikipedia/commons/thumb/4/4c/Public_key_shared_secret.svg/250px-Public_key_shared_secret.svg.png) |
+| Digital signatures, but not encrypted | Prof of Identity | [RSA is a public-key algorithm](https://cryptography.io/en/latest/hazmat/primitives/asymmetric/rsa/) for encrypting and signing messages. |  [Diffie-Hellman](https://cryptography.io/en/latest/hazmat/primitives/asymmetric/dh/) key exchange (D–H) is a method that allows two parties to jointly agree on a, shared secret using an insecure channel.  |
+| :--: | :--: | :-- | :-- |
+| <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/78/Private_key_signing.svg/250px-Private_key_signing.svg.png" width="350px" height="200px"> | <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/3/34/Public-Key-Infrastructure.svg/300px-Public-Key-Infrastructure.svg.png" width="570px" height="240px"> | ![](https://upload.wikimedia.org/wikipedia/commons/thumb/f/f9/Public_key_encryption.svg/250px-Public_key_encryption.svg.png) | ![](https://upload.wikimedia.org/wikipedia/commons/thumb/4/4c/Public_key_shared_secret.svg/250px-Public_key_shared_secret.svg.png) |
 
  
