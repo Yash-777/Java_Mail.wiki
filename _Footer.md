@@ -7,3 +7,5 @@ Finally, we need to look for the `{JAVA_HOME}/lib/security` folder and replace t
 > **Java KeyStores** (`*.jks, *.keystore, *.jceks, *.ks`)
 > **PKCS #12 Keystores** (`*.pfx, *.p12`)
 > **Bouncy Castle Keystores** (`*.bks, *.uber`)
+
+> [Baeldung.com](https://www.baeldung.com/java-bouncy-castle) Preparing Certificate And Private Key [Baeldung.cer, Baeldung.p12](https://github.com/eugenp/tutorials/tree/master/libraries/src/main/resources) (password = “password”)
