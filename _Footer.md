@@ -9,3 +9,5 @@ Finally, we need to look for the `{JAVA_HOME}/lib/security` folder and replace t
 > **Bouncy Castle Keystores** (`*.bks, *.uber`)
 
 > [Baeldung.com](https://www.baeldung.com/java-bouncy-castle) Preparing Certificate And Private Key [Baeldung.cer, Baeldung.p12](https://github.com/eugenp/tutorials/tree/master/libraries/src/main/resources) (password = “password”)
+
+> <img width="72" height="30" src="http://www.w3.org/Icons/w3c_home" alt="W3C"> [Symmetric Key encryption](https://www.w3.org/TR/xmlenc-core1-testcases/): The private keys and corresponding certificates are stored in files ending with ".p12". These are PKCS12 files with password `passwd`.
