@@ -1,8 +1,7 @@
-Java Cryptography Extension (JCE) Unlimited Strength Jurisdiction Policy Files [UnlimitedJCEPolicyJDK8](https://www.oracle.com/technetwork/java/javase/downloads/jce8-download-2133166.html)
+Java Cryptography Extension (JCE) Unlimited Strength Jurisdiction Policy Files [UnlimitedJCEPolicyJDK8](https://www.oracle.com/technetwork/java/javase/downloads/jce8-download-2133166.html)<sup>[`C:\Softwares\JDK\jdk1.8.0_121\jre\lib\security`](https://www.oracle.com/java/technologies/javase-jce8-downloads.html)</sup>
 
-we need to extract the zipped file into a directory of our choice – which contains two jar files: `local_policy.jar`, `US_export_policy.jar`
-
-Finally, we need to look for the `{JAVA_HOME}/lib/security` folder and replace the existing policy files with the ones that we’ve extracted here.
+we need to extract the zipped file into a directory of our choice – which contains two jar files: `local_policy.jar`, `US_export_policy.jar`<br />
+Finally, we need to look for the **`{JAVA_HOME}/lib/security`** folder and replace the existing policy files with the ones that we’ve extracted here.
 
 > **Java KeyStores** (`*.jks, *.keystore, *.jceks, *.ks`)
 > **PKCS #12 Keystores** (`*.pfx, *.p12`)
