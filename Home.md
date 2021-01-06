@@ -1,10 +1,33 @@
+> Please use [MXtoolBox](https://mxtoolbox.com/) to have a test for your MX records. `Test mail server SMTP (port 25)`
+
+> Mail Server: Connection issue
+
+```
+javax.mail.MessagingException: Could not connect to SMTP host: mail.corporate.online, port: 25;
+  nested exception is:
+	java.net.SocketException: Permission denied: connect
+	at com.sun.mail.smtp.SMTPTransport.openServer(SMTPTransport.java:1282)
+	at com.sun.mail.smtp.SMTPTransport.protocolConnect(SMTPTransport.java:370)
+	at javax.mail.Service.connect(Service.java:275)
+```	
+
+> Mail Server send Mail to ToAddress Mail Server: 
+
+```
+Caused by: javax.mail.SendFailedException: Invalid Addresses;
+  nested exception is:
+	com.sun.mail.smtp.SMTPAddressFailedException: 550 5.1.2 unknown host or domain: myaccount@corporate.online;
+```
+	
+This means that our mail server was not able to locate the mail server for `corporate.online` (mail.corporate.online) in the Internet's domain name service (DNS). If it can't be found in the DNS, the mail server can't connect to the target mail server to deliver the message. 
+
 #### [keytool - Key and Certificate Management Tool](https://docs.oracle.com/javase/6/docs/technotes/tools/windows/keytool.html)
 
 
 
 #### [KeyStore Explorer](http://keystore-explorer.org/) <img height="20" width="20" alt="@kaikramer" src="https://avatars1.githubusercontent.com/u/7840192?s=60&amp;v=4"> <sup>[github](https://github.com/kaikramer/keystore-explorer)</sup>
 
-KeyStore Explorer is an open source GUI replacement for the Java command-line utilities keytool and jarsigner. KeyStore Explorer presents their functionality, and more, via an intuitive graphical user interface.
+KeyStore Explorer is an open-source GUI replacement for the Java command-line utilities keytool and jarsigner. KeyStore Explorer presents their functionality, and more, via an intuitive graphical user interface.
 
 > [Java Cryptography Extension (JCE)](https://n8felton.wordpress.com/2015/06/22/creating-a-java-keystore-jks-for-papercut-with-keystore-explorer/)
 
@@ -27,9 +50,9 @@ The first approach is probably most common for servers accessible to
 partners outside a company.  The second approach is probably most
 common for servers used within a company.
 
-1. Server certificates may be signed be a well known public
+1. Server certificates may be signed be a well-known public
    **Certificate Authority** (TrustedRoot CA [`.pfx`](https://pki.atos.net/trustcenter/en/pki-services/ssl-certificates), `.p12`).  The default Java keystore file contains
-   the public keys of well known Certificate Authorities and can
+   the public keys of well-known Certificate Authorities and can
    verify the server's certificate by following the chain of
    certificates signing the server's certificate back to one of
    these well known CA certificates.
