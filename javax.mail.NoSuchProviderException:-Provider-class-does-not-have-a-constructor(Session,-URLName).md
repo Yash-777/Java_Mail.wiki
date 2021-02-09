@@ -8,6 +8,8 @@ Different Ways of solution:
  * [POST](https://www.eclipse.org/lists/equinox-dev/msg07127.html): I read some threads in several forums where people had encountered the same when there were multiple versions of java mail available through
 different classloaders.
 
+Fail LOG:
+
 ```log
 DEBUG: getProvider() returning provider protocol=imap; type=javax.mail.Provider$Type@6accb714; class=com.sun.mail.imap.IMAPStore; vendor=Oracle
 
@@ -16,6 +18,16 @@ at javax.mail.Session.getService(Session.java:488)
 at javax.mail.Session.getStore(Session.java:296)
 at javax.mail.Session.getStore(Session.java:271)
 at com.java.mail.IMAP_MimeMail.mailFetch(IMAP_MimeMail.java:317)   // session.getStore("imap");
+```
+
+Success LOG:
+```out
+DEBUG: JavaMail version 1.6.2
+DEBUG: successfully loaded resource: /META-INF/javamail.default.address.map
+DEBUG: setDebug: JavaMail version 1.6.2
+DEBUG: getProvider() returning javax.mail.Provider[STORE,imap,com.sun.mail.imap.IMAPStore,Oracle]
+DEBUG IMAP: mail.imap.partialfetch: false
+DEBUG IMAP: mail.imap.ignorebodystructuresize: false
 ```
 
 pom.xml
