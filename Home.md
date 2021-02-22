@@ -1,3 +1,7 @@
+#### [Sending and Reading Messages Using JavaMail](https://docs.oracle.com/cd/E18930_01/html/821-2418/fwfiy.html)
+
+ * [How to send emails and avoid them being classified as spam?](https://serverfault.com/questions/48428/how-to-send-emails-and-avoid-them-being-classified-as-spam)
+
 > Please use [MXtoolBox](https://mxtoolbox.com/) to have a test for your MX records. `Test mail server SMTP (port 25)`
 
 > Mail Server: Connection issue
