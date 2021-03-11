@@ -1,3 +1,10 @@
+#### Download/Export SSL certificate form chrome
+
+Windows
+![](https://github.com/Yash-777/Java_Mail/blob/master/GoogleChromeExportSLLCert.png?raw=true)
+
+[MAC](https://stackoverflow.com/a/59466184/5081877)
+
 #### [Sending and Reading Messages Using JavaMail](https://docs.oracle.com/cd/E18930_01/html/821-2418/fwfiy.html)
 
  * [How to send emails and avoid them being classified as spam?](https://serverfault.com/questions/48428/how-to-send-emails-and-avoid-them-being-classified-as-spam)
