@@ -1,3 +1,45 @@
+#### [MIME Message Format](https://docs.microsoft.com/en-us/previous-versions/office/developer/exchange-server-2010/aa494197(v=exchg.140))
+
+Multipurpose Internet Mail Extensions (MIME) is an Internet standard that extends the format of email messages to support text in character sets other than ASCII, as well as attachments of audio, video, images, and application programs.
+
+
+> [Message Content-Type](https://www.w3.org/Protocols/rfc1341/7_3_Message.html)
+
+
+```
+Content-Type               : text/plain
+Content-Type               : text/html; charset="us-ascii"
+Content-Type               : multipart/mixed; boundary=frontier
+
+Content-Type               : application/pkcs7-signature; name=smime.p7s; smime-type=signed-data
+Content-Transfer-Encoding  : base64
+Content-Disposition        : attachment; filename="smime.p7s"
+Content-Description        : S/MIME Cryptographic Signature
+
+Content-Type               : application/pkcs7-mime; name="smime.p7m"; smime-type=enveloped-data
+Content-Transfer-Encoding  : base64
+Content-Disposition        : attachment; filename="smime.p7m"
+Content-Description        : S/MIME Encrypted Message
+```
+
+```
+Content-Type: multipart/mixed; boundary=frontier
+
+This is a message with multiple parts in MIME format.
+--frontier
+Content-Type: text/plain
+
+This is the body of the message.
+--frontier
+Content-Type: application/octet-stream
+Content-Transfer-Encoding: base64
+
+PGh0bWw+CiAgPGhlYWQ+CiAgPC9oZWFkPgogIDxib2R5PgogICAgPHA+VGhpcyBpcyB0aGUg
+Ym9keSBvZiB0aGUgbWVzc2FnZS48L3A+CiAgPC9ib2R5Pgo8L2h0bWw+Cg==
+--frontier--
+```
+
+
 #### Algorithms and key specifications for S/MIME
 The following algorithms and keys must be used with the specified key lengths7:
 
