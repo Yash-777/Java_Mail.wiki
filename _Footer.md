@@ -10,3 +10,5 @@ Finally, we need to look for the **`{JAVA_HOME}/lib/security`** folder and repla
 > [Baeldung.com](https://www.baeldung.com/java-bouncy-castle) Preparing Certificate And Private Key [Baeldung.cer, Baeldung.p12](https://github.com/eugenp/tutorials/tree/master/libraries/src/main/resources) (password = “password”)
 
 > <img width="72" height="30" src="http://www.w3.org/Icons/w3c_home" alt="W3C"> [Symmetric Key encryption](https://www.w3.org/TR/xmlenc-core1-testcases/): The private keys and corresponding certificates are stored in files ending with ".p12". These are PKCS12 files with password `passwd`.
+
+> #### [KeyStore Explorer](http://keystore-explorer.org/) <img height="30" width="30" alt="@kaikramer" src="https://avatars1.githubusercontent.com/u/7840192?s=60&amp;v=4"> <sup>[github](https://github.com/kaikramer/keystore-explorer)</sup> KeyStore Explorer is an open-source GUI replacement for the Java command-line utilities keytool and jarsigner.
